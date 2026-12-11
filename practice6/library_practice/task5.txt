@@ -1,2 +1,0 @@
--- Задание 1, пункт 5. Напишите SQL для добавления выбранных книг в book_selection.
-INSERT INTO student_01.book_selection (book_id) VALUES (7), (8), (26)

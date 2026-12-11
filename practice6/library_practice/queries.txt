@@ -1,9 +1,0 @@
--- Задание 2. Напишите SQL для пунктов 1–4 своего варианта.
--- 1.
-SELECT id, title FROM library.books WHERE author = 'Пушкин' ORDER BY id
--- 2.
-SELECT id, title, publication_year FROM library.books ORDER BY publication_year DESC, id LIMIT 5
--- 3.
-SELECT id, title, available_copies FROM library.books JOIN library.copies ON books.id = copies.book_id WHERE genre = 'повесть' ORDER BY books.id
--- 4.
-SELECT COUNT(*) FROM library.copies WHERE available_copies > 0
